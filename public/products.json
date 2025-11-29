@@ -1,0 +1,26 @@
+[
+    {
+        "id": 1,
+        "name": "T-shirt",
+        "price": 10.99,
+        "image": "https://i.postimg.cc/nL56tFnK/T_shirt.jpg"
+    },
+    {
+        "id": 2,
+        "name": "Shoes",
+        "price": 19.99,
+        "image": "https://i.postimg.cc/43nrM7Ry/Shoes.jpg"
+    },
+    {
+        "id": 3,
+        "name": "Hat",
+        "price": 29.99,
+        "image": "https://i.postimg.cc/zfM91zqF/Hat.jpg"
+    },
+    {
+        "id": 4,
+        "name": "Bag",
+        "price": 15.99,
+        "image": "https://i.postimg.cc/25JPfkCG/Bag.jpg"
+    }
+]
